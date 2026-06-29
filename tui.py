@@ -131,8 +131,6 @@ class WhisperTUI(App):
         layout: vertical;
     }
 
-    /* The whole top section (header + form + buttons) takes its
-       natural height, then the log fills the rest of the screen. */
     #controls {
         height: 35%;
         padding: 1 2;
@@ -164,8 +162,6 @@ class WhisperTUI(App):
         height: 1;
     }
 
-    /* Log is the dominant element: it gets 70% of the screen
-       height and is at least 18 lines tall. */
     #output {
         height: 65%;
         min-height: 18;

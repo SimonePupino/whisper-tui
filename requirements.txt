@@ -1,0 +1,2 @@
+textual>=0.78.0
+openai-whisper
